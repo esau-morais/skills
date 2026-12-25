@@ -45,6 +45,12 @@ Each of these has one recorded use or none.
 | [`dxe-interface-copy`](skills/dxe-interface-copy/SKILL.md) | "fix the copy in this form" | Rewrites labels, errors and empty states so they say what happens. |
 | [`find-references`](skills/find-references/SKILL.md) | "find references for this" | Collects visual references on a canvas, each linked to its source. |
 
+## Global instructions
+
+[`AGENTS.md`](AGENTS.md) holds the rules I give every agent in every project. `CLAUDE.md` is a symlink to it, so Claude Code and tools that read `AGENTS.md` get the same text. It requires the `unslop` skill before any prose.
+
+The plugin does not install this file. Copy the rules you want into `~/.claude/CLAUDE.md` for Claude Code or `~/.codex/AGENTS.md` for Codex.
+
 ## Install
 
 Claude Code:

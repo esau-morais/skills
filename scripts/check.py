@@ -71,6 +71,10 @@ for page, text in (("README.md", readme), ("CREDITS.md", credits)):
         if not (ROOT / link).exists():
             errors.append(f"{page}: broken link {link}")
 
+link = git("ls-files", "-s", "--", "CLAUDE.md").stdout
+if not link.startswith("120000") or git("show", ":CLAUDE.md").stdout != "AGENTS.md":
+    errors.append("CLAUDE.md: must be a symlink to AGENTS.md")
+
 if git("diff", "--name-only", "--", "skills").stdout or git(
     "ls-files", "--others", "--exclude-standard", "--", "skills"
 ).stdout:
