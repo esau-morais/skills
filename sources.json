@@ -1,0 +1,144 @@
+{
+  "skills": {
+    "babysit-pr": {
+      "repo": "t3dotgg/tstack",
+      "path": "skills/babysit-pr",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "tree": "0ca84e22a287f5e7e80800f45f1fbb1ae8621688",
+      "license": "MIT",
+      "licenseFile": "licenses/t3dotgg-tstack.txt"
+    },
+    "break-ui": {
+      "repo": "emilkowalski/skills",
+      "path": "skills/break-ui",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "tree": "ca83e368b9f04d90409a3f01f341ffcd7f2f9a67",
+      "license": "MIT",
+      "licenseFile": "licenses/emilkowalski-skills.txt"
+    },
+    "code-review": {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/code-review",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "tree": "a9a6c457e738cf5761263878fb5a85c80b464b62",
+      "license": "MIT",
+      "licenseFile": "licenses/mattpocock-skills.txt"
+    },
+    "dxe-interface-copy": {
+      "repo": "kemiljk/skills",
+      "path": "skills/dxe-interface-copy",
+      "commit": "df63af923b30a9d796c31fab8813c832f2a20665",
+      "tree": "86ed7b5ef475ae1051f4188e5631823629117905",
+      "license": "MIT",
+      "licenseFile": "licenses/kemiljk-skills.txt"
+    },
+    "file-pr": {
+      "repo": "t3dotgg/tstack",
+      "path": "skills/file-pr",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "tree": "41776bef25932b4327776d5da94c0989f31dc63f",
+      "license": "MIT",
+      "licenseFile": "licenses/t3dotgg-tstack.txt"
+    },
+    "find-references": {
+      "repo": "ibelick/skills",
+      "path": "skills/find-references",
+      "commit": "301548b627b2415413756e85203f1cd1d47b77b4",
+      "tree": "96580df11e1ddf6641225205af708d360614da4b",
+      "license": "MIT",
+      "licenseFile": "licenses/ibelick-skills.txt"
+    },
+    "fix-layout-shift": {
+      "repo": "emilkowalski/skills",
+      "path": "skills/fix-layout-shift",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "tree": "c05dd4f298924ca1adaf55cff05a0ff734942004",
+      "license": "MIT",
+      "licenseFile": "licenses/emilkowalski-skills.txt"
+    },
+    "improve-ui": {
+      "repo": "ibelick/skills",
+      "path": "skills/improve-ui",
+      "commit": "301548b627b2415413756e85203f1cd1d47b77b4",
+      "tree": "dfe1caace864e8a5db1719c4440633cd7f2f7e83",
+      "license": "MIT",
+      "licenseFile": "licenses/ibelick-skills.txt"
+    },
+    "leaving-pr-comments": {
+      "repo": "t3dotgg/tstack",
+      "path": "skills/leaving-pr-comments",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "tree": "676a9387a6b4a9e0d3ac2ed0eca3e86fe97598c0",
+      "license": "MIT",
+      "licenseFile": "licenses/t3dotgg-tstack.txt"
+    },
+    "page-load-timing-checks": {
+      "own": true
+    },
+    "prototype": {
+      "repo": "emilkowalski/skills",
+      "path": "skills/prototype",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "tree": "d0d7034956a64ab5a737cc2318904cdaeb76e011",
+      "license": "MIT",
+      "licenseFile": "licenses/emilkowalski-skills.txt"
+    },
+    "review-animations": {
+      "repo": "emilkowalski/skills",
+      "path": "skills/review-animations",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "tree": "b9a496a83fd47d20e68f65106ab5fb890e1dab6c",
+      "license": "MIT",
+      "licenseFile": "licenses/emilkowalski-skills.txt"
+    },
+    "tdd": {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/tdd",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "tree": "c1721392e602fd19c205036c1e79a375ffca7690",
+      "license": "MIT",
+      "licenseFile": "licenses/mattpocock-skills.txt"
+    },
+    "ui-research": {
+      "repo": "emilkowalski/skills",
+      "path": "skills/ui-research",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "tree": "5075f4e42a3326773d7c147ac0fb5092351c7f80",
+      "license": "MIT",
+      "licenseFile": "licenses/emilkowalski-skills.txt"
+    },
+    "unslop": {
+      "repo": "cursor/plugins",
+      "path": "harness/pstack/claude-code/skills/unslop",
+      "commit": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
+      "tree": "3319d5baa095167501a128703a008446dd099d0c",
+      "license": "MIT",
+      "licenseFile": "licenses/cursor-plugins-pstack.txt",
+      "changes": "Removed `disable-model-invocation: true`, so agents can start it on their own."
+    },
+    "untangle-codebase": {
+      "repo": "caldoai/skills",
+      "path": "skills/untangle-codebase",
+      "commit": "d5b68dace378219890d821adb3685538e2c69b04",
+      "tree": "bf2f9fc0f8dcd62103862d30260007dfecd7ea35",
+      "license": "MIT",
+      "licenseFile": "licenses/caldoai-skills.txt"
+    },
+    "vercel-react-best-practices": {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-best-practices",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "tree": "a77b7afc12ff3069c9742c7e821e03657c1ebd39",
+      "license": "MIT",
+      "licenseFile": "licenses/vercel-labs-agent-skills.txt"
+    },
+    "web-design-guidelines": {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/web-design-guidelines",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "tree": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "license": "MIT",
+      "licenseFile": "licenses/vercel-labs-agent-skills.txt"
+    }
+  }
+}

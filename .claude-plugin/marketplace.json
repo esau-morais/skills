@@ -1,0 +1,14 @@
+{
+  "name": "esau-morais",
+  "description": "The agent skills and agents I use most, with the source and licence of each one.",
+  "owner": {
+    "name": "esau-morais"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "18 skills and 4 agents for UI work, reviews, pull requests and writing."
+    }
+  ]
+}
