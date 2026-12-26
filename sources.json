@@ -1,5 +1,13 @@
 {
   "skills": {
+    "automate-me": {
+      "repo": "cursor/plugins",
+      "path": "harness/pstack/claude-code/skills/automate-me",
+      "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "tree": "c5bbf235eb339c05f4b66a4786d205eb95c65121",
+      "license": "MIT",
+      "licenseFile": "licenses/cursor-plugins-pstack.txt"
+    },
     "babysit-pr": {
       "repo": "t3dotgg/tstack",
       "path": "skills/babysit-pr",
@@ -19,10 +27,19 @@
     "code-review": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/code-review",
-      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-      "tree": "a9a6c457e738cf5761263878fb5a85c80b464b62",
+      "commit": "5c89081d4bbeb3d039a42093653f90bb698d780e",
+      "tree": "d8e341cee7980127dddda05159bedf25dc853615",
       "license": "MIT",
-      "licenseFile": "licenses/mattpocock-skills.txt"
+      "licenseFile": "licenses/mattpocock-skills.txt",
+      "changes": "I reworded it, added an optional second opinion from another provider, and made small diffs run without sub-agents."
+    },
+    "create-verification-skill": {
+      "repo": "cursor/plugins",
+      "path": "harness/pstack/claude-code/skills/create-verification-skill",
+      "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "tree": "1ccf2d6f2f4c1bec790ed3105a55d8a5fce5b173",
+      "license": "MIT",
+      "licenseFile": "licenses/cursor-plugins-pstack.txt"
     },
     "dxe-interface-copy": {
       "repo": "kemiljk/skills",
@@ -31,6 +48,14 @@
       "tree": "86ed7b5ef475ae1051f4188e5631823629117905",
       "license": "MIT",
       "licenseFile": "licenses/kemiljk-skills.txt"
+    },
+    "eli5": {
+      "repo": "anthropics/claude-plugins-community",
+      "path": "eli5/skills/eli5",
+      "commit": "d384e89be45cda3353221d11b877b9b2c869d7b6",
+      "tree": "d16165120b7658216c79601b0ee568f42e540961",
+      "license": "MIT",
+      "licenseFile": "licenses/thariq-eli5.txt"
     },
     "file-pr": {
       "repo": "t3dotgg/tstack",
@@ -72,6 +97,15 @@
       "license": "MIT",
       "licenseFile": "licenses/t3dotgg-tstack.txt"
     },
+    "no-comments": {
+      "repo": "cursor/plugins",
+      "path": "pstack/skills/no-comments",
+      "commit": "99559f2f52047978602ef365589275831e76af07",
+      "tree": "db5caac72d02599dbfee5f44b08b34e46c373bc3",
+      "license": "MIT",
+      "licenseFile": "licenses/cursor-plugins-pstack.txt",
+      "changes": "I rewrote the steps, added the Comment Sicko prompt so it works without the rest of pstack, and let agents start it on their own."
+    },
     "page-load-timing-checks": {
       "own": true
     },
@@ -83,6 +117,23 @@
       "license": "MIT",
       "licenseFile": "licenses/emilkowalski-skills.txt"
     },
+    "react-doctor": {
+      "repo": "millionco/react-doctor",
+      "path": "skills/react-doctor",
+      "commit": "6477745de287cea9bae6aecf6d8847d280ba5ee3",
+      "tree": "f8b262eade27f77c710801c818f8ac7a4dbf1a6c",
+      "license": "Modified MIT",
+      "licenseFile": "licenses/millionco-react-doctor.txt"
+    },
+    "reflect": {
+      "repo": "cursor/plugins",
+      "path": "pstack/skills/reflect",
+      "commit": "b0b9c7a0baf8b6aa1d00bf77d4101e577d4ba411",
+      "tree": "7c91f4bf727d5ef2d7ad5f19bd8c5771e6b3ab63",
+      "license": "MIT",
+      "licenseFile": "licenses/cursor-plugins-pstack.txt",
+      "changes": "I rewrote `SKILL.md` for Claude Code. It covers recent sessions, reviews inline and applies accepted edits without asking. The four reference files are unchanged."
+    },
     "review-animations": {
       "repo": "emilkowalski/skills",
       "path": "skills/review-animations",
@@ -92,12 +143,13 @@
       "licenseFile": "licenses/emilkowalski-skills.txt"
     },
     "tdd": {
-      "repo": "mattpocock/skills",
-      "path": "skills/engineering/tdd",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-      "tree": "c1721392e602fd19c205036c1e79a375ffca7690",
+      "repo": "cursor/plugins",
+      "path": "pstack/skills/tdd",
+      "commit": "24bd6eb895d63a6e76fabfea2cb344384d177d79",
+      "tree": "3a761ae539f19c61c7ae73eddbec54951d44e752",
       "license": "MIT",
-      "licenseFile": "licenses/mattpocock-skills.txt"
+      "licenseFile": "licenses/cursor-plugins-pstack.txt",
+      "changes": "I rewrote it. It adds a rule to name the bug before writing a test, a test budget, and sections on mocks and cleaning up a suite. It also draws on Matt Pocock's `tdd` skill."
     },
     "ui-research": {
       "repo": "emilkowalski/skills",
@@ -109,12 +161,12 @@
     },
     "unslop": {
       "repo": "cursor/plugins",
-      "path": "harness/pstack/claude-code/skills/unslop",
-      "commit": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
-      "tree": "3319d5baa095167501a128703a008446dd099d0c",
+      "path": "pstack/skills/unslop",
+      "commit": "73f8be4873ea4ba2b7378243a036d3360c69e04d",
+      "tree": "35153230eaaf0aa02437e7004bc319b33c5fbe1f",
       "license": "MIT",
       "licenseFile": "licenses/cursor-plugins-pstack.txt",
-      "changes": "Removed `disable-model-invocation: true`, so agents can start it on their own."
+      "changes": "I reworded it, added three rules about what to leave out, and removed `disable-model-invocation: true` so agents can start it on their own."
     },
     "untangle-codebase": {
       "repo": "caldoai/skills",

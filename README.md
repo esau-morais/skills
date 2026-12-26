@@ -1,6 +1,6 @@
 # skills
 
-The skills and agents I use with Claude Code and OpenBot, most used first. Most of the skills are other people's work. I picked them, pinned the versions and kept their licences. [CREDITS.md](CREDITS.md) lists the source of each one.
+The skills and agents I use with Claude Code and OpenBot, most used first. Most of the skills are other people's work. I picked them, rewrote a few for how I work, pinned the versions and kept their licences. [CREDITS.md](CREDITS.md) lists the source of each one.
 
 ## Most used
 
@@ -28,15 +28,21 @@ These are the four OpenBot bots I use most, in order of use. I wrote new, genera
 
 ## More skills
 
-Each of these has one recorded use or none.
+Each of these has one recorded use or none in that count, which covers only my personal machines.
 
 | Skill | Say | What it does |
 |---|---|---|
 | [`babysit-pr`](skills/babysit-pr/SKILL.md) | "babysit this PR" | Watches CI and review comments, and fixes the findings that are real. |
 | [`file-pr`](skills/file-pr/SKILL.md) | "file a PR" | Opens a short pull request that starts with the problem. |
 | [`leaving-pr-comments`](skills/leaving-pr-comments/SKILL.md) | (automatic) | Formats comments an agent posts on GitHub for you. |
-| [`code-review`](skills/code-review/SKILL.md) | "review since main" | Reviews a change against the repo's standards and against its issue. |
-| [`tdd`](skills/tdd/SKILL.md) | "do this test-first" | Works red, then green, with rules for which tests are worth keeping. |
+| [`code-review`](skills/code-review/SKILL.md) | "review since main" | Reviews a change against the repo's standards and against its issue, with an optional second opinion from another provider's model. |
+| [`tdd`](skills/tdd/SKILL.md) | "do this test-first" | Makes the agent name the bug a test catches before it writes the test. |
+| [`no-comments`](skills/no-comments/SKILL.md) | "run no-comments" | Deletes needless code comments and fixes the workarounds they excuse. |
+| [`reflect`](skills/reflect/SKILL.md) | `/skills:reflect` | Finds corrections you repeated in recent sessions and edits your skills so you stop repeating them. |
+| [`react-doctor`](skills/react-doctor/SKILL.md) | "run react doctor" | Scans React code for bugs, performance and accessibility problems, and scores it. |
+| [`create-verification-skill`](skills/create-verification-skill/SKILL.md) | `/skills:create-verification-skill` | Writes a skill that starts your app, uses it like a user and saves the evidence. |
+| [`automate-me`](skills/automate-me/SKILL.md) | `/skills:automate-me` | Turns your working habits into a skill that agents can follow. |
+| [`eli5`](skills/eli5/SKILL.md) | `/skills:eli5 how DNS works` | Explains a topic to a beginner on a page with big pictures and few words. |
 | [`untangle-codebase`](skills/untangle-codebase/SKILL.md) | `/skills:untangle-codebase` | Refactors a codebase so that code that changes together sits together. |
 | [`break-ui`](skills/break-ui/SKILL.md) | "try to break this UI" | Renders a component with worst-case data and reports what fails. |
 | [`improve-ui`](skills/improve-ui/SKILL.md) | "audit this screen" | Finds UI problems and writes plans for another agent to carry out. |
@@ -74,13 +80,13 @@ Copied skills have no `skills:` prefix. A copy replaces any skill you already ha
 - `file-pr` and `babysit-pr` need the [GitHub CLI](https://cli.github.com). They hand over to each other and to `leaving-pr-comments`, so install all three.
 - The watcher in `babysit-pr` needs Python 3 on Linux, macOS or WSL. By default it waits for a Greptile or Macroscope review. If you use neither, pass `--until green`.
 - `code-review` reads the issue behind a change. If your agent does not know where issues live, the skill points to a setup skill in [mattpocock/skills](https://github.com/mattpocock/skills), which is not included here.
+- The second opinion in `code-review` sends your diff to another company. It is off unless you approve a provider for the repo.
+- `reflect` edits your local skills without asking first. It reads Claude Code session logs, so it does not work in other tools.
+- `react-doctor` needs Node. For a full cleanup it downloads its current instructions from react.doctor and follows them.
+- `automate-me` and `create-verification-skill` were written for Cursor and read `docs/harness/claude-code.md` to work in Claude Code. If you copy them by hand, copy that file too. They mention `poteto-mode` and `maintain-verification-skill`, which are in [pstack](https://github.com/cursor/plugins/tree/main/pstack) and not included here.
 - `find-references` needs Node 18 or later and Chrome, Chromium, Edge or Brave.
 - `fix-layout-shift` installs `playwright-core` in your project and needs Google Chrome.
 - `ui-checker` and `page-load-timing-checks` need a browser tool.
-
-## Not included
-
-I also keep `no-comments`, a skill that deletes needless code comments with an agent called `comment-sicko`. It calls several other pstack skills, so install all of [pstack](https://github.com/cursor/plugins/tree/main/pstack) to use it.
 
 ## Make it yours
 
@@ -92,7 +98,7 @@ After a change, stage it and run the checker:
 python3 scripts/check.py
 ```
 
-It confirms that the tables match the files, that each copied skill is identical to its pinned source, and that each has a licence. If you edit a copied skill, describe the edit under `changes` in [`sources.json`](sources.json) and in [CREDITS.md](CREDITS.md).
+It confirms that the tables match the files, that each copied skill is identical to its pinned source or has its changes described, and that each has a licence. If you edit a copied skill, describe the edit under `changes` in [`sources.json`](sources.json) and in [CREDITS.md](CREDITS.md).
 
 ## License
 
