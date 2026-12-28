@@ -77,7 +77,7 @@ git clone https://github.com/esau-morais/skills
 cp -R skills/skills/unslop ~/.codex/skills/
 ```
 
-On Windows, clone it to `~\.agents\skills-repo` and run `scripts\link.ps1` to link every skill for Claude Code and tools that read `~/.agents/skills`. Run it again to update.
+To use the repo as your whole `~/.agents` folder, clone it there and run `~/.agents/scripts/link.sh`, or `scripts\link.ps1` on Windows. That links every skill for Claude Code too. Run it again to update.
 
 Copied skills have no `skills:` prefix. A copy replaces any skill you already have with the same name.
 
@@ -89,7 +89,7 @@ Copied skills have no `skills:` prefix. A copy replaces any skill you already ha
 - The second opinion in `code-review` sends your diff to another company. It is off unless you approve a provider for the repo.
 - `reflect` edits your local skills without asking first. It reads Claude Code session logs, so it does not work in other tools.
 - `react-doctor` needs Node. For a full cleanup it downloads its current instructions from react.doctor and follows them.
-- `automate-me` and `create-verification-skill` were written for Cursor and read `docs/harness/claude-code.md` to work in Claude Code. If you copy them by hand, copy that file too. They mention `poteto-mode` and `maintain-verification-skill`, which are in [pstack](https://github.com/cursor/plugins/tree/main/pstack) and not included here.
+- `automate-me` and `create-verification-skill` were written for Cursor. Each has a `claude-code.md` that makes it work in Claude Code. They mention `poteto-mode` and `maintain-verification-skill`, which are in [pstack](https://github.com/cursor/plugins/tree/main/pstack) and not included here.
 - `find-references`, `extract-taste` and `refine-taste` need Node 18 or later and Chrome, Chromium, Edge or Brave.
 - `refine-taste` uses files from `extract-taste`, so install both. It runs a local server that only your machine can reach.
 - `fix-layout-shift` installs `playwright-core` in your project and needs Google Chrome.

@@ -5,11 +5,11 @@
 | Skill | Author | Source | Licence | Changes |
 |---|---|---|---|---|
 | `agent-browser` | Vercel | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser/tree/e461e8e92fc8b90d1952259f52b0351045ee6594/skills/agent-browser) | [Apache-2.0](licenses/vercel-labs-agent-browser.txt) | None |
-| `automate-me` | Lauren Tan | [cursor/plugins](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/harness/pstack/claude-code/skills/automate-me) | [MIT](licenses/cursor-plugins-pstack.txt) | None |
+| `automate-me` | Lauren Tan | [cursor/plugins](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/harness/pstack/claude-code/skills/automate-me) | [MIT](licenses/cursor-plugins-pstack.txt) | I put the Claude Code adapter it reads inside the skill folder, as `claude-code.md`. |
 | `babysit-pr` | Theo Browne | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills/babysit-pr) | [MIT](licenses/t3dotgg-tstack.txt) | None |
 | `break-ui` | Emil Kowalski | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui) | [MIT](licenses/emilkowalski-skills.txt) | None |
 | `code-review` | Matt Pocock | [mattpocock/skills](https://github.com/mattpocock/skills/tree/5c89081d4bbeb3d039a42093653f90bb698d780e/skills/engineering/code-review) | [MIT](licenses/mattpocock-skills.txt) | I reworded it, added an optional second opinion from another provider, and made small diffs run without sub-agents. |
-| `create-verification-skill` | Lauren Tan | [cursor/plugins](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/harness/pstack/claude-code/skills/create-verification-skill) | [MIT](licenses/cursor-plugins-pstack.txt) | None |
+| `create-verification-skill` | Lauren Tan | [cursor/plugins](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/harness/pstack/claude-code/skills/create-verification-skill) | [MIT](licenses/cursor-plugins-pstack.txt) | I put the Claude Code adapter it reads inside the skill folder, as `claude-code.md`. |
 | `dxe-interface-copy` | Karl Koch | [kemiljk/skills](https://github.com/kemiljk/skills/tree/df63af923b30a9d796c31fab8813c832f2a20665/skills/dxe-interface-copy) | [MIT](licenses/kemiljk-skills.txt) | None |
 | `eli5` | Thariq Shihipar | [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community/tree/d384e89be45cda3353221d11b877b9b2c869d7b6/eli5/skills/eli5) | [MIT](licenses/thariq-eli5.txt) | None |
 | `extract-taste` | Julien Thibeaut | [ibelick/skills](https://github.com/ibelick/skills/tree/301548b627b2415413756e85203f1cd1d47b77b4/skills/extract-taste) | [MIT](licenses/ibelick-skills.txt) | None |
@@ -39,6 +39,6 @@ vercel-labs/agent-skills has no licence file. Its README states MIT. [The note i
 
 `eli5` has no licence file of its own. [The note in `licenses/`](licenses/thariq-eli5.txt) records what its plugin manifest says.
 
-[`docs/harness/claude-code.md`](docs/harness/claude-code.md) is an unedited copy from [pstack](https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/harness/pstack/claude-code/docs/harness/claude-code.md), under [the same licence](licenses/cursor-plugins-pstack.txt). `automate-me` and `create-verification-skill` read it.
+`claude-code.md` in `automate-me` and `create-verification-skill` is an unedited copy from [pstack](https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/harness/pstack/claude-code/docs/harness/claude-code.md), under [the same licence](licenses/cursor-plugins-pstack.txt).
 
 The four agents were written for this repository.

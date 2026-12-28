@@ -14,7 +14,8 @@
       "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
       "tree": "c5bbf235eb339c05f4b66a4786d205eb95c65121",
       "license": "MIT",
-      "licenseFile": "licenses/cursor-plugins-pstack.txt"
+      "licenseFile": "licenses/cursor-plugins-pstack.txt",
+      "changes": "I put the Claude Code adapter it reads inside the skill folder, as `claude-code.md`."
     },
     "babysit-pr": {
       "repo": "t3dotgg/tstack",
@@ -47,7 +48,8 @@
       "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
       "tree": "1ccf2d6f2f4c1bec790ed3105a55d8a5fce5b173",
       "license": "MIT",
-      "licenseFile": "licenses/cursor-plugins-pstack.txt"
+      "licenseFile": "licenses/cursor-plugins-pstack.txt",
+      "changes": "I put the Claude Code adapter it reads inside the skill folder, as `claude-code.md`."
     },
     "dxe-interface-copy": {
       "repo": "kemiljk/skills",
