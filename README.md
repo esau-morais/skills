@@ -77,6 +77,8 @@ git clone https://github.com/esau-morais/skills
 cp -R skills/skills/unslop ~/.codex/skills/
 ```
 
+On Windows, clone it to `~\.agents\skills-repo` and run `scripts\link.ps1` to link every skill for Claude Code and tools that read `~/.agents/skills`. Run it again to update.
+
 Copied skills have no `skills:` prefix. A copy replaces any skill you already have with the same name.
 
 ## Requirements
