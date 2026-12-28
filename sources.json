@@ -57,6 +57,14 @@
       "license": "MIT",
       "licenseFile": "licenses/thariq-eli5.txt"
     },
+    "extract-taste": {
+      "repo": "ibelick/skills",
+      "path": "skills/extract-taste",
+      "commit": "301548b627b2415413756e85203f1cd1d47b77b4",
+      "tree": "e84b18df18fa855d5a43642db60d37287599c839",
+      "license": "MIT",
+      "licenseFile": "licenses/ibelick-skills.txt"
+    },
     "file-pr": {
       "repo": "t3dotgg/tstack",
       "path": "skills/file-pr",
@@ -124,6 +132,14 @@
       "tree": "f8b262eade27f77c710801c818f8ac7a4dbf1a6c",
       "license": "Modified MIT",
       "licenseFile": "licenses/millionco-react-doctor.txt"
+    },
+    "refine-taste": {
+      "repo": "ibelick/skills",
+      "path": "skills/refine-taste",
+      "commit": "301548b627b2415413756e85203f1cd1d47b77b4",
+      "tree": "4a642f66005345f4ebb0c00e2e2010de8412c7ed",
+      "license": "MIT",
+      "licenseFile": "licenses/ibelick-skills.txt"
     },
     "reflect": {
       "repo": "cursor/plugins",

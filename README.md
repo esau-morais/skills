@@ -50,6 +50,8 @@ Each of these has one recorded use or none in that count, which covers only my p
 | [`review-animations`](skills/review-animations/SKILL.md) | `/skills:review-animations` | Reviews motion code against Emil Kowalski's standards. |
 | [`dxe-interface-copy`](skills/dxe-interface-copy/SKILL.md) | "fix the copy in this form" | Rewrites labels, errors and empty states so they say what happens. |
 | [`find-references`](skills/find-references/SKILL.md) | "find references for this" | Collects visual references on a canvas, each linked to its source. |
+| [`extract-taste`](skills/extract-taste/SKILL.md) | "extract the taste of this site" | Measures a site, image, video or app and rebuilds its colours, type and key elements in code, for an agent to build from. |
+| [`refine-taste`](skills/refine-taste/SKILL.md) | "refine the taste in taste/linear" | Compares an `extract-taste` canvas with its source and saves a closer version. Your comments on the canvas steer the next one. |
 
 ## Global instructions
 
@@ -84,7 +86,8 @@ Copied skills have no `skills:` prefix. A copy replaces any skill you already ha
 - `reflect` edits your local skills without asking first. It reads Claude Code session logs, so it does not work in other tools.
 - `react-doctor` needs Node. For a full cleanup it downloads its current instructions from react.doctor and follows them.
 - `automate-me` and `create-verification-skill` were written for Cursor and read `docs/harness/claude-code.md` to work in Claude Code. If you copy them by hand, copy that file too. They mention `poteto-mode` and `maintain-verification-skill`, which are in [pstack](https://github.com/cursor/plugins/tree/main/pstack) and not included here.
-- `find-references` needs Node 18 or later and Chrome, Chromium, Edge or Brave.
+- `find-references`, `extract-taste` and `refine-taste` need Node 18 or later and Chrome, Chromium, Edge or Brave.
+- `refine-taste` uses files from `extract-taste`, so install both. It runs a local server that only your machine can reach.
 - `fix-layout-shift` installs `playwright-core` in your project and needs Google Chrome.
 - `ui-checker` and `page-load-timing-checks` need a browser tool.
 
