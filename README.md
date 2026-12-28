@@ -49,6 +49,8 @@ Each of these has one recorded use or none in that count, which covers only my p
 | [`page-load-timing-checks`](skills/page-load-timing-checks/SKILL.md) | "check this page before launch" | Times elements that appear late, from screen recordings. |
 | [`review-animations`](skills/review-animations/SKILL.md) | `/skills:review-animations` | Reviews motion code against Emil Kowalski's standards. |
 | [`dxe-interface-copy`](skills/dxe-interface-copy/SKILL.md) | "fix the copy in this form" | Rewrites labels, errors and empty states so they say what happens. |
+| [`taste-copywriting`](skills/taste-copywriting/SKILL.md) | "write the copy for this landing page" | Writes website and interface copy in plain language, with facts checked against the source. |
+| [`agent-browser`](skills/agent-browser/SKILL.md) | "open this site and take a screenshot" | Controls a browser from the command line, to test pages, fill in forms and collect data. |
 | [`find-references`](skills/find-references/SKILL.md) | "find references for this" | Collects visual references on a canvas, each linked to its source. |
 | [`extract-taste`](skills/extract-taste/SKILL.md) | "extract the taste of this site" | Measures a site, image, video or app and rebuilds its colours, type and key elements in code, for an agent to build from. |
 | [`refine-taste`](skills/refine-taste/SKILL.md) | "refine the taste in taste/linear" | Compares an `extract-taste` canvas with its source and saves a closer version. Your comments on the canvas steer the next one. |
@@ -89,6 +91,7 @@ Copied skills have no `skills:` prefix. A copy replaces any skill you already ha
 - `find-references`, `extract-taste` and `refine-taste` need Node 18 or later and Chrome, Chromium, Edge or Brave.
 - `refine-taste` uses files from `extract-taste`, so install both. It runs a local server that only your machine can reach.
 - `fix-layout-shift` installs `playwright-core` in your project and needs Google Chrome.
+- `agent-browser` needs its CLI: `npm i -g agent-browser && agent-browser install`. It tells agents to use it before any built-in browser tool.
 - `ui-checker` and `page-load-timing-checks` need a browser tool.
 
 ## Make it yours

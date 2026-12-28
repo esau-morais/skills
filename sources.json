@@ -1,5 +1,13 @@
 {
   "skills": {
+    "agent-browser": {
+      "repo": "vercel-labs/agent-browser",
+      "path": "skills/agent-browser",
+      "commit": "e461e8e92fc8b90d1952259f52b0351045ee6594",
+      "tree": "e1c4aba8ccbebe60881bd234b1bd11dce01e4cc2",
+      "license": "Apache-2.0",
+      "licenseFile": "licenses/vercel-labs-agent-browser.txt"
+    },
     "automate-me": {
       "repo": "cursor/plugins",
       "path": "harness/pstack/claude-code/skills/automate-me",
@@ -157,6 +165,14 @@
       "tree": "b9a496a83fd47d20e68f65106ab5fb890e1dab6c",
       "license": "MIT",
       "licenseFile": "licenses/emilkowalski-skills.txt"
+    },
+    "taste-copywriting": {
+      "repo": "Leonxlnx/taste-skill",
+      "path": "skills/taste-copywriting",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+      "tree": "0223012a47aa699cc7d97edeae5a1ce76165f476",
+      "license": "MIT",
+      "licenseFile": "licenses/leonxlnx-taste-skill.txt"
     },
     "tdd": {
       "repo": "cursor/plugins",
